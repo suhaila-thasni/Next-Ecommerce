@@ -1,0 +1,171 @@
+/* ===============================
+   LAVENDER FOOTER – FULLY VISIBLE
+================================ */
+
+.lavender-footer {
+  width: 100%;
+  display: block;
+  position: relative;
+  clear: both;
+  overflow: visible;
+
+  /* 🌸 SOFT LAVENDER GRADIENT */
+  background: linear-gradient(
+    180deg,
+    #efe9fb 0%,
+    #d8c9ef 45%,
+    #cbb8ea 100%
+  );
+
+  /* 🌸 VERY LIGHT BORDER */
+  border-top: 1px solid rgba(180, 165, 220, 0.35);
+
+  color: #6b5fa7;
+  padding: 50px 20px 25px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===============================
+   CONTAINER WIDTH CONTROL
+================================ */
+
+.footer-top,
+.footer-bottom {
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* ===============================
+   TOP SECTION
+================================ */
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(180, 165, 220, 0.4);
+  padding-bottom: 30px;
+}
+
+/* ===============================
+   COLUMNS
+================================ */
+
+.footer-column {
+  flex: 1 1 220px;
+  min-width: 200px;
+  margin: 15px;
+}
+
+.footer-column h4 {
+  font-size: 13px;
+  color: #6b5fa7;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+/* ===============================
+   LIST ITEMS
+================================ */
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin: 8px 0;
+  font-size: 13px;
+  color: #6b5fa7;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.footer-column ul li:hover {
+  color: #4f438f;
+  transform: translateX(4px);
+}
+
+/* ===============================
+   LINKS
+================================ */
+
+.footer-column a {
+  color: #6b5fa7;
+  text-decoration: none;
+}
+
+.footer-column a:hover {
+  color: #4f438f;
+}
+
+/* ===============================
+   ADDRESS
+================================ */
+
+.footer-column.address p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #6b5fa7;
+}
+
+/* ===============================
+   SOCIAL ICONS
+================================ */
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+  align-items: center;
+}
+
+.social-icons img {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  filter: opacity(0.9);
+}
+
+.social-icons img:hover {
+  transform: scale(1.15);
+}
+
+/* ===============================
+   FOOTER BOTTOM
+================================ */
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 22px;
+  font-size: 13px;
+  color: #6b5fa7;
+  gap: 12px;
+}
+
+/* ===============================
+   RESPONSIVE – ALWAYS VISIBLE
+================================ */
+
+@media (max-width: 768px) {
+  .footer-top,
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .footer-column {
+    margin: 10px 0;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
